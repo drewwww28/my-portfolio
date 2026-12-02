@@ -1161,3 +1161,27 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   .contact-info h1 { font-size:48px; }
   #contact { padding:55px 20px; }
 }
+
+
+/* Tool logos: preserve recognizable brand marks and give each icon room */
+#tools-i-use .logo-container {
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(22px, 3.2vw, 48px);
+}
+#tools-i-use .logo1 {
+  display: block;
+  width: clamp(76px, 8vw, 104px);
+  height: 82px;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  object-fit: contain;
+  filter: none;
+  opacity: 1;
+  flex: 0 0 auto;
+}
+@media (max-width: 600px) {
+  #tools-i-use .logo1 { width: 68px; height: 68px; }
+}
