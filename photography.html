@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Images</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/59055942d9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="carousel-container">
+    
+        <div class="slides" id="slides">
+          <div class="slide" style="background-image: url('JXS13905.JPG');"></div>
+          <div class="slide" style="background-image: url('malico.JPG');"></div>
+          <div class="slide" style="background-image: url('DSCF1083.JPG');"></div>
+          <div class="slide" style="background-image: url('JXS14140.JPG');"></div>
+          <div class="slide" style="background-image: url('adv.JPG');"></div>
+        </div>
+        <button class="nav-btn prev" onclick="moveSlide(-1)">❮</button>
+        <button class="nav-btn next" onclick="moveSlide(1)">❯</button>
+      </div>
+      <h1 class="sample">Captured with Fujifilm X-S10</h1>
+      <p class="under-sample">Every image tells a story. Through the lens, I capture more than just a scene—I preserve emotion, detail, and meaning. Whether it’s a fleeting glance, a vibrant setting, or a powerful expression, my goal is to turn moments into timeless visuals.</p>
+    
+      <script>
+        let index = 0;
+    
+        function moveSlide(step) {
+          const slides = document.getElementById("slides");
+          const total = slides.children.length;
+          index = (index + step + total) % total;
+          slides.style.transform = `translateX(-${index * 100}%)`;
+        }
+    
+        // Auto slide (optional)
+        setInterval(() => moveSlide(1), 5000);
+      </script>
+    
+    
+    </div>
+    
+</body>
+</html>
