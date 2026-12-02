@@ -1093,7 +1093,7 @@ nav ul li a:hover { color:var(--peach); }
 /* Tools strip */
 #tools-i-use { background:var(--orange); padding:0; }
 .logo-container { background:var(--orange); border:0; gap:clamp(8px,2vw,26px); padding:34px 5%; }
-.logo1 { width:clamp(74px,9vw,118px); max-width:18%; max-height:75px; object-fit:contain; padding:10px; filter:grayscale(1) brightness(0) invert(1); opacity:.9; }
+.logo1 { width:clamp(74px,9vw,118px); max-width:18%; max-height:75px; object-fit:contain; padding:10px; filter:none; opacity:1; }
 .logo1:hover { opacity:1; transform:translateY(-5px) scale(1.04); }
 
 /* Work gallery */
