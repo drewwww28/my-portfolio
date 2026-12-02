@@ -1172,8 +1172,8 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
 }
 #tools-i-use .logo1 {
   display: block;
-  width: clamp(52px, 5.2vw, 64px);
-  height: 58px;
+  width: clamp(38px, 4vw, 46px);
+  height: 44px;
   max-width: none;
   max-height: none;
   padding: 0;
@@ -1183,7 +1183,7 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   flex: 0 0 auto;
 }
 @media (max-width: 600px) {
-  #tools-i-use .logo1 { width: 46px; height: 48px; }
+  #tools-i-use .logo1 { width: 34px; height: 36px; }
 }
 
 
