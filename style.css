@@ -1228,3 +1228,23 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   text-indent: 0;
   text-align: left;
 }
+
+
+/* Force the hero role label and name heading onto the exact same left edge */
+#header .header-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#header .header-text > p,
+#header .header-text > h1 {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  align-self: flex-start;
+  position: relative;
+  left: 0;
+  right: auto;
+  transform: none;
+  text-align: left;
+}
