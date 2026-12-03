@@ -262,5 +262,33 @@
         document.getElementById(tabname).classList.add("active-tab")
     }
 </script>
+
+    // Reveal selected content gently as it enters the viewport.
+    (function () {
+      const revealTargets = document.querySelectorAll(
+        "#about .row, #services .services-list > div, #tools-i-use .logo1, #portfolio .sub-title3, #portfolio .card, #contact .contact-container"
+      );
+
+      if (!("IntersectionObserver" in window)) return;
+
+      revealTargets.forEach((element, index) => {
+        element.classList.add("scroll-reveal");
+        if (element.matches("#tools-i-use .logo1, #services .services-list > div, #portfolio .card")) {
+          element.style.transitionDelay = (index % 4) * 90 + "ms";
+        }
+      });
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+
+      revealTargets.forEach(element => revealObserver.observe(element));
+    })();
+
 </body>
 </html>
