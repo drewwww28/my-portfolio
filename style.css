@@ -1353,3 +1353,31 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   background: var(--forest);
   color: var(--paper);
 }
+
+
+/* Smooth page navigation and subtle scroll-reveal motion */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.65,.3,1);
+  will-change: opacity, transform;
+}
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scroll-reveal,
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}
