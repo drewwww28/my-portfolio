@@ -1419,3 +1419,23 @@ html {
   font-size: 24px;
   line-height: 1;
 }
+
+
+/* Give the Show More button breathing room before the Contact section */
+#portfolio .show-more {
+  margin-top: 44px;
+  margin-bottom: 0;
+  padding-bottom: 36px;
+}
+#portfolio {
+  padding-bottom: clamp(96px, 11vw, 150px);
+}
+@media (max-width: 600px) {
+  #portfolio .show-more {
+    margin-top: 32px;
+    padding-bottom: 24px;
+  }
+  #portfolio {
+    padding-bottom: 88px;
+  }
+}
