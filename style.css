@@ -1283,3 +1283,38 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   position: relative;
   z-index: 1;
 }
+
+
+/* Dark mode for the Projects section directly below the tools strip */
+#portfolio {
+  background: #242424;
+  color: #F7F6EF;
+}
+#portfolio .sub-title3 {
+  color: #F7F6EF;
+}
+#portfolio .sub-title3 span {
+  color: #F07836;
+}
+#portfolio .card {
+  background: #303030;
+  border-color: #414141;
+  box-shadow: none;
+}
+#portfolio .card-title {
+  color: #FFFFFF;
+}
+#portfolio .card-description {
+  color: #D0D0CC;
+}
+#portfolio .card:hover {
+  border-color: #F07836;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, .22);
+}
+#portfolio button.learn-more .button-text {
+  color: #F7F6EF;
+}
+#portfolio button.learn-more .circle {
+  background: #F07836;
+  color: #242424;
+}
