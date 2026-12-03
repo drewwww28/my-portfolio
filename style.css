@@ -1209,3 +1209,22 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
 @media (max-width: 600px) {
   #tools-i-use .logo1 { width: 68px; height: 68px; }
 }
+
+
+/* Align the Drew wordmark and hero text to the same left edge */
+#header nav .logo {
+  margin: 0;
+  padding: 0;
+}
+#header .header-text {
+  margin-left: 0;
+  padding-left: 0;
+  text-align: left;
+}
+#header .header-text p,
+#header .header-text h1 {
+  margin-left: 0;
+  padding-left: 0;
+  text-indent: 0;
+  text-align: left;
+}
