@@ -1268,3 +1268,16 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   transform: none;
   text-align: left;
 }
+
+
+/* Make the Contact Me heading clearly visible on the dark contact panel */
+#contact .contact-info h1 {
+  display: block;
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 800;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, .28);
+  position: relative;
+  z-index: 1;
+}
