@@ -1381,3 +1381,41 @@ html {
     will-change: auto;
   }
 }
+
+
+/* Keep homepage Facebook, Instagram, and email icons on one aligned row */
+#header .contact-home {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+#header .contact-home > a:not(.button1) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  font-size: 24px;
+}
+#header .contact-home > a:not(.button1) i {
+  display: block;
+  padding: 0;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+#header .contact-home > i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1;
+}
