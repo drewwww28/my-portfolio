@@ -1187,8 +1187,9 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
 }
 
 
-/* Tool logos: balanced spacing and consistent white brand marks */
+/* Tools strip: charcoal background with vivid orange brand marks */
 #tools-i-use {
+  background: #242424;
   padding: 0;
 }
 #tools-i-use .logo-container {
@@ -1201,6 +1202,7 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   padding: clamp(48px, 5.5vw, 72px) 7%;
   column-gap: clamp(32px, 4vw, 58px);
   row-gap: 34px;
+  background: #242424;
 }
 #tools-i-use .logo1 {
   display: block;
@@ -1211,7 +1213,7 @@ a { transition:color .2s ease, background .2s ease, transform .2s ease; }
   margin: 0;
   padding: 0;
   object-fit: contain;
-  filter: brightness(0) invert(1);
+  filter: brightness(0) saturate(100%) invert(45%) sepia(92%) saturate(1936%) hue-rotate(347deg) brightness(99%) contrast(93%);
   opacity: 1;
   flex: 0 0 auto;
   transition: transform .25s ease;
