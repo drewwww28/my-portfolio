@@ -1461,3 +1461,23 @@ html {
     margin-top: 44px;
   }
 }
+
+
+/* Keep the Show More label readable when its orange circle expands */
+#portfolio button.learn-more .button-text {
+  z-index: 2;
+  color: var(--ink);
+  white-space: nowrap;
+  pointer-events: none;
+  transition: color .45s cubic-bezier(.65, 0, .076, 1);
+}
+#portfolio button.learn-more:hover .button-text,
+#portfolio button.learn-more:focus-visible .button-text {
+  color: #FFFFFF;
+}
+#portfolio button.learn-more .circle {
+  z-index: 1;
+}
+#portfolio button.learn-more {
+  isolation: isolate;
+}
