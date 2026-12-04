@@ -1439,3 +1439,25 @@ html {
     padding-bottom: 88px;
   }
 }
+
+
+/* Keep Show More in place; create the separation after the portfolio section */
+#portfolio {
+  padding-bottom: 0;
+}
+#portfolio .show-more {
+  margin-top: 40px;
+  margin-bottom: 0;
+  padding: 0;
+}
+#contact {
+  margin-top: 64px;
+}
+@media (max-width: 600px) {
+  #portfolio .show-more {
+    margin-top: 32px;
+  }
+  #contact {
+    margin-top: 44px;
+  }
+}
