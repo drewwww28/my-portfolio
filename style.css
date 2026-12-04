@@ -1463,64 +1463,94 @@ html {
 }
 
 
-/* Keep the Show More label readable when its orange circle expands */
-#portfolio button.learn-more .button-text {
-  z-index: 2;
-  color: var(--ink);
-  white-space: nowrap;
-  pointer-events: none;
-  transition: color .45s cubic-bezier(.65, 0, .076, 1);
-}
-#portfolio button.learn-more:hover .button-text,
-#portfolio button.learn-more:focus-visible .button-text {
-  color: #FFFFFF;
-}
-#portfolio button.learn-more .circle {
-  z-index: 1;
-}
+/* Stable Show More button: keep the label visible; remove the expanding overlay */
 #portfolio button.learn-more {
-  isolation: isolate;
-}
-
-
-/* Make the Show More label readable while the pill expands */
-#portfolio button.learn-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: auto;
+  min-width: 184px;
+  height: 52px;
+  padding: 0 24px 0 9px;
   position: relative;
-  width: 12rem;
-  height: 3rem;
-  isolation: isolate;
+  isolation: auto;
+  overflow: visible;
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--forest);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color .25s ease, border-color .25s ease, transform .25s ease;
 }
 #portfolio button.learn-more .circle {
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 3rem;
-  height: 3rem;
-  z-index: 1;
-}
-#portfolio button.learn-more .button-text {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  display: flex;
+  position: relative;
+  inset: auto;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
   margin: 0;
-  padding: 0 0 0 2.5rem;
-  color: #242424;
-  font-size: 0.82rem;
-  font-weight: 700;
-  line-height: 1;
-  white-space: nowrap;
-  pointer-events: none;
-  transition: color .45s cubic-bezier(.65, 0, .076, 1);
+  border-radius: 50%;
+  background: var(--orange);
+  z-index: auto;
+  transition: background-color .25s ease, transform .25s ease;
 }
-#portfolio button.learn-more:hover .button-text,
-#portfolio button.learn-more:focus .button-text,
-#portfolio button.learn-more:active .button-text {
-  color: #fff;
+#portfolio button.learn-more .circle .icon.arrow {
+  position: relative;
+  display: block;
+  left: auto;
+  top: auto;
+  bottom: auto;
+  margin: 0;
+  width: 14px;
+  height: 2px;
+  background: #fff;
+  transform: none;
+}
+#portfolio button.learn-more .circle .icon.arrow::before {
+  top: -4px;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid #fff;
+  border-right: 2px solid #fff;
+  transform: rotate(45deg);
+}
+#portfolio button.learn-more .button-text {
+  position: static;
+  display: inline-block;
+  inset: auto;
+  margin: 0;
+  padding: 0;
+  color: #fff !important;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: .08em;
+  text-align: left;
+  white-space: nowrap;
+  z-index: auto;
+  pointer-events: none;
+  transition: none;
+}
+#portfolio button.learn-more:hover,
+#portfolio button.learn-more:focus-visible {
+  background: #343a30;
+  border-color: var(--orange);
+  transform: translateY(-2px);
 }
 #portfolio button.learn-more:hover .circle,
-#portfolio button.learn-more:focus .circle,
+#portfolio button.learn-more:focus-visible .circle,
 #portfolio button.learn-more:active .circle {
-  width: 100%;
+  width: 34px;
+  background: var(--orange);
+  transform: translateX(2px);
+}
+#portfolio button.learn-more:hover .button-text,
+#portfolio button.learn-more:focus-visible .button-text,
+#portfolio button.learn-more:active .button-text {
+  color: #fff !important;
 }
