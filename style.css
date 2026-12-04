@@ -1481,3 +1481,46 @@ html {
 #portfolio button.learn-more {
   isolation: isolate;
 }
+
+
+/* Make the Show More label readable while the pill expands */
+#portfolio button.learn-more {
+  position: relative;
+  width: 12rem;
+  height: 3rem;
+  isolation: isolate;
+}
+#portfolio button.learn-more .circle {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3rem;
+  height: 3rem;
+  z-index: 1;
+}
+#portfolio button.learn-more .button-text {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 0 0 2.5rem;
+  color: #242424;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: color .45s cubic-bezier(.65, 0, .076, 1);
+}
+#portfolio button.learn-more:hover .button-text,
+#portfolio button.learn-more:focus .button-text,
+#portfolio button.learn-more:active .button-text {
+  color: #fff;
+}
+#portfolio button.learn-more:hover .circle,
+#portfolio button.learn-more:focus .circle,
+#portfolio button.learn-more:active .circle {
+  width: 100%;
+}
