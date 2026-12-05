@@ -1576,3 +1576,9 @@ html {
 #portfolio .card:hover {
   border-color: var(--line);
 }
+
+
+/* Match the My Work accent word to the heading's black text */
+#portfolio .sub-title3 span {
+  color: #000000;
+}
