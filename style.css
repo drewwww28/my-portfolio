@@ -1554,3 +1554,12 @@ html {
 #portfolio button.learn-more:active .button-text {
   color: #fff !important;
 }
+
+/* Align the About Me heading and portrait at the same top edge */
+#about .row {
+  align-items: flex-start;
+}
+#about .about-col-1 img {
+  display: block;
+  margin-top: 0;
+}
