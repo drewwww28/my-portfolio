@@ -1570,3 +1570,9 @@ html {
   display: block;
   margin-top: 0;
 }
+
+
+/* Keep project cards from showing an orange outline on hover */
+#portfolio .card:hover {
+  border-color: var(--line);
+}
